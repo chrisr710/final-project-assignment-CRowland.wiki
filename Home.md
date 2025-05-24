@@ -5,9 +5,9 @@ One of the practical reasons for the obsolescence of the original analog synth w
 
 Controlling the synthesizer via analog means, typically provided by an electro-mechanical piano keyboard arranged as a voltage divider, is equally complicated and prone to mechanical issues.
 
-_I am aware of most of these issues because I spent a number of years as a repairman in this field_
+_I am aware of these issues because I spent a number of years as a repairman in this field._
 
-The goal of this project then would be to develop a digitally CONTROLLED analog synthesizer which can produce tones that are _generated _via analog means but _controlled_ digitally.
+The goal of this project then would be to develop a digitally CONTROLLED analog synthesizer which can produce tones that are _generated_ via analog means but _controlled_ digitally.
 
 The digital portions of this project will be provided by a buildroot-provisioned BeagleBone SBC which reads inputs from a standard MIDI keyboard and outputs scaled voltages via integration with DACs. The scaled voltages will be used to drive a VCO (voltage controlled oscillator) and a VCA (voltage controlled amplifier), which will produce the actual waveforms via analog means. 
 
