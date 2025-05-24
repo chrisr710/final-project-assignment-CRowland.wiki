@@ -12,5 +12,7 @@ The goal of this project is to develop a digitally a musical synthesizer which p
 The digital portions of this project will be provided by a buildroot-provisioned Beagle Bone single board computer which reads inputs from a standard MIDI keyboard and outputs scaled voltages via integration with DACs. The scaled voltages will be used to drive an analog VCO (voltage controlled oscillator) and a VCA (voltage controlled amplifier), which will produce the actual waveforms via analog means. 
 
 
+
+
 # Target Build System
 Buildroot will be used for this project, to generate a Linux kernel/filesystem which can read MIDI messages (essentially a serial protocol) sent from a Midi Keyboard. The build will also contain I2C drivers to communicate to the DACs to generate the voltages. Finally, the build will host the custom application to respond to MIDI messages, interpret them, and use them to generate appropriate scaled voltages to the analog components.
