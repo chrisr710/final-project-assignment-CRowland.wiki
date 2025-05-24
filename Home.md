@@ -4,6 +4,8 @@ Analog musical synthesizers revolutionized music in the 1970s through the 1980's
 One of the practical reasons for the obsolescence of the original analog synth was the complexity involved in designing, producing, and maintaining this technology. The primary components such as oscillators, filters, and amplifiers are provided by discreet components and require significant, complex tuning at production and during maintenance. 
 
 Controlling the synthesizer via analog means, typically provided by an electro-mechanical piano keyboard arranged as a voltage divider, is equally complicated and prone to mechanical issues.
+![diagram](https://github.com/user-attachments/assets/aa4ef00d-6f3d-4232-81a2-4eff2ed59d62)
+
 
 _I am aware of these issues because I spent a number of years as a repairman in this field._
 
