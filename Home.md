@@ -20,5 +20,6 @@ The digital portions of this project will be provided by a buildroot-provisioned
 # Target Build System
 Buildroot will be used for this project, to generate a Linux kernel/filesystem which can read MIDI messages (essentially a serial protocol) sent from a Midi Keyboard. The build will also contain I2C drivers to communicate to the DACs to generate the voltages. Finally, the build will host the custom application to respond to MIDI messages, interpret them, and use them to generate appropriate scaled voltages to the analog components.
 
-# References
+# Resources
+In addition to the standard packages, I plan to incorporate the I2C packages described here
 https://github.com/Pivosgroup/buildroot-linux-kernel/blob/master/drivers/usb/gadget/Kconfig
