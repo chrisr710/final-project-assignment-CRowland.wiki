@@ -9,7 +9,7 @@ Controlling the synthesizer via analog means, typically provided by an electro-m
 
 _I am aware of these issues because I spent a number of years as a repairman in this field._
 
-The goal of this project is to develop a digitally a musical synthesizer which produces tones via analog means but can be _controlled_ digitally.
+The goal of this project is to develop a musical synthesizer which produces tones via analog means but can be _controlled_ digitally.
 
 The digital portions of this project will be provided by a buildroot-provisioned Beagle Bone single board computer which reads inputs from a standard MIDI keyboard and outputs scaled voltages via integration with DACs. The scaled voltages will be used to drive an analog VCO (voltage controlled oscillator) and a VCA (voltage controlled amplifier), which will produce the actual waveforms via analog means. 
 
