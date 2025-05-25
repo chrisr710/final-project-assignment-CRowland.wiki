@@ -11,32 +11,39 @@ _Note: I am familiar with these issues because I spent a number of years as musi
 
 The goal of this project is to develop a musical synthesizer which produces tones via analog means but can be _controlled_ digitally.
 
-The digital portions of this project will be provided by a buildroot-provisioned Beagle Bone single board computer which reads inputs from a standard MIDI keyboard and outputs scaled voltages via integration with DACs. The scaled voltages will be used to drive an analog VCO (voltage controlled oscillator) and a VCA (voltage controlled amplifier), which will produce the actual waveforms via analog means. 
+The digital portions of this project will be provided by a buildroot-provisioned Beagle Bone single board computer which reads inputs from a standard MIDI keyboard and outputs control voltages via the use of DACs (Digital to analog converters). The control voltages will be used to drive an analog VCO (voltage controlled oscillator) and a VCA (voltage controlled amplifier), which will produce and shape the actual waveforms via analog means. 
 
 ![diagram](https://github.com/user-attachments/assets/aa4ef00d-6f3d-4232-81a2-4eff2ed59d62)
 
 
 
 # Target Build System
-Buildroot will be used for this project, to generate a Linux kernel/filesystem which can read MIDI messages (essentially a serial protocol) sent from a Midi Keyboard. The build will also contain I2C drivers to communicate to the DACs to generate the voltages. Finally, the build will host the custom application to respond to MIDI messages, interpret them, and use them to generate appropriate scaled voltages to the analog components.
+Buildroot will be used for this project, to generate a Linux kernel/filesystem with the appropriate capabilities to run the synthesizer. Capabilities include reading MIDI messages (essentially a serial protocol) sent from a Midi Keyboard over USB. The build will also contain I2C drivers to communicate to the DACs to generate the voltages. Finally, the build will host the custom application to respond to MIDI messages, interpret them, and use them to generate appropriate scaled voltages to the analog components.
 
 # Hardware Platform
+BeagleBone Black (already acquired and in the supported hardware).
 
 # Open Source Projects Used
+I plan to incorporate the I2C packages for the BeagleBone Black described [here](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Beagle-Bone-Black-Devicetree-Hardware-Support) and the USB gadget support [here.](https://github.com/Pivosgroup/buildroot-linux-kernel/blob/master/drivers/usb/gadget/Kconfig)
+
 
 # Previously Discussed Content
+For the custom application I will use the queues, buffers, and asynchronous methods we covered in part 1 and part 2 of the class, referencing my work in the repository for assignments 3-and-later [here](https://github.com/cu-ecen-aeld/assignments-3-and-later-chrisr710).
+
 
 # New Content
+New content will include the defconfig and creation of packages required for the build. This will include a custom application to interpret the Midi messages and translate them to appropriate control voltages via the DACs. 
 
 # Shared Material
+I will be working on this project alone.
 
 # Source Code Organization
+Source code will be in this repository, dedicated to the project. https://github.com/chrisr710/final-project-assignment-CRowland
 
 # Group Overview
+I will not be doing this project as part of a group. The demands of my schedule outside of the coursework make it difficult to collaborate.
 
 # Schedule Page
-# Resources
-In addition to the standard packages, I plan to incorporate the I2C packages for the BeagleBone Black described [here](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Beagle-Bone-Black-Devicetree-Hardware-Support)
-and the USB gadget support [here.](https://github.com/Pivosgroup/buildroot-linux-kernel/blob/master/drivers/usb/gadget/Kconfig)
-For the custom application I will use the queues, buffers, and asynchronous methods we covered in part 1 and part 2 of the class, referencing my work in the repository for assignments 3-and-later [here](https://github.com/cu-ecen-aeld/assignments-3-and-later-chrisr710).
+
+
 
