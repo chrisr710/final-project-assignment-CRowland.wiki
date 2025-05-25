@@ -44,6 +44,7 @@ Source code will be in this repository, dedicated to the project. https://github
 I will not be doing this project as part of a group. The demands of my schedule outside of the coursework make it difficult to collaborate.
 
 # Schedule Page
+Linked [here.](https://github.com/users/chrisr710/projects/1)
 
 
 
