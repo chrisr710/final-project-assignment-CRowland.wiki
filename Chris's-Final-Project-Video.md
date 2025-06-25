@@ -1,14 +1,14 @@
 # Overview
 This page provide's an overview of Chris Rowland's contribution to the AESD Final Project
 
-#Video Outline
+# Video Outline
 [video link](https://www.youtube.com/watch?v=HNJj-O3d_6I)
 https://www.youtube.com/watch?v=HNJj-O3d_6I
 
 ## The video demonstrates:
 A look at what the instrument looks like and a discussion of how it works. There is also a demonstration of the instrument being played.
 
-#Challenges
+# Challenges
 * Parsing the MIDI protocol was challenging. The midi protocol is somewhat complex; the meaning of a byte is determined by the previous bytes, so you can't just read a byte or a set number of bytes, you must keep track of what you received before to determine what the present data means. 
 * Bit ops needed to be used in both parsing midi (split the byte into parts, each of which has a different meaning), and also in sending the 12 bit I2c value that the DACs required from a 16 bit int was a bit of a challenge (no pun intended). Lower-level operations, in other words.
 * Although it made it a lot easier to build just my package and transfer it to the BeagleBone over SCP as I iterated over testing, it still took a bit more time than compiling and testing locally. Additionally, all the testing required physical hardware powered on and set up, meaning more prep work and limited locations to do the testing in. Can't test the synth at Starbucks, etc.
