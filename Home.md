@@ -46,5 +46,10 @@ I will not be doing this project as part of a group. The demands of my schedule 
 # Schedule Page
 Linked [here.](https://github.com/users/chrisr710/projects/1)
 
+# Video Page
+Linked [here.](https://github.com/chrisr710/final-project-assignment-CRowland/wiki/Chris's-Final-Project-Video)
 
+# Build Notes
+If you want to repeat this and build your own version of this, awesome! (and a bit surprising). The Buildroot version used to build this is 2024.02.8-30-g4088777f7b. First clone this repository, then clone buildroot as a submodule in the same directory as the midi-reader directory and the base_external directory. Use the provided build script to build, give it an hour or 2, then you can download the sd card image and burn it to an sd card (with dd, or balena etcher, etc.). 
+I have attached the schematic for the VCO. The VCA was a custom ad-hoc design using a BJT and an LM358 op amp. This was not an electronics project, per se, and did not want to spend too much time perfecting the analog circuitry. 
 
